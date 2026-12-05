@@ -1,0 +1,90 @@
+/* 2ndwindow.org — one stylesheet for every page */
+:root {
+  --ink: #232323;
+  --muted: #5f6368;
+  --accent: #2f7ea3;
+  --paper: #ffffff;
+  --page: #f4f4f4;
+  --night: #141414;
+  --rule: #e4e4e4;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 300 18px/1.6 "Raleway", "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+strong, b { font-weight: 600; }
+
+/* Header and hero */
+.hero {
+  position: relative;
+  color: #fff;
+  background: #1d2a33 url("img/hero.jpg") center 30% / cover no-repeat;
+}
+.sub .hero { background-image: url("../img/hero.jpg"); }
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: rgba(16, 28, 38, 0.55);
+}
+.hero > * { position: relative; }
+nav {
+  display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px 32px;
+  max-width: 1140px; margin: 0 auto; padding: 32px 24px 0;
+}
+nav a { color: #fff; font-weight: 400; padding-bottom: 6px; border-bottom: 2px solid transparent; }
+nav a:hover { text-decoration: none; border-bottom-color: rgba(255,255,255,.6); }
+nav a[aria-current="page"] { border-bottom-color: #fff; }
+.hero-text { max-width: 1140px; margin: 0 auto; padding: 150px 24px 120px; display: flex; justify-content: flex-end; }
+.hero-text div { max-width: 560px; }
+.hero h1 { font-size: 44px; line-height: 1.15; font-weight: 600; margin: 0 0 18px; }
+.hero p { font-size: 19px; margin: 0; }
+.sub .hero-text { padding: 60px 24px 50px; justify-content: center; text-align: center; }
+.sub .hero h1 { font-weight: 300; text-transform: uppercase; letter-spacing: .02em; margin: 0; }
+
+/* Content */
+main { max-width: 1140px; margin: 40px auto 64px; padding: 0 24px; }
+.card { background: var(--paper); padding: 56px 64px; margin-bottom: 40px; }
+h2 { font-size: 28px; font-weight: 600; margin: 0 0 24px; }
+.about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: start; }
+.about img { width: 100%; height: auto; display: block; }
+.about p { margin: 0 0 18px; }
+
+.stories { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.stories li { border-top: 1px solid var(--rule); padding: 22px 0 26px; }
+.tag { display: block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.stories a { font-size: 20px; font-weight: 600; line-height: 1.35; }
+.stories p { margin: 8px 0 0; font-size: 16px; color: var(--ink); }
+.more { margin: 24px 0 0; font-size: 16px; }
+
+.awards { margin: 0; padding-left: 1.1em; }
+.awards li { margin-bottom: 12px; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
+.contact-grid dl { margin: 0; }
+.contact-grid dt { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 18px; }
+.contact-grid dt:first-child { margin-top: 0; }
+.contact-grid dd { margin: 2px 0 0; }
+.fingerprint { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; word-spacing: .2em; }
+.es { color: var(--muted); }
+
+footer { background: var(--night); color: #b9b9b9; font-size: 15px; }
+footer div { max-width: 1140px; margin: 0 auto; padding: 40px 24px; }
+footer a { color: #fff; }
+
+@media (max-width: 800px) {
+  body { font-size: 17px; }
+  nav { justify-content: center; padding: 20px 16px 0; gap: 8px 22px; }
+  .hero-text { padding: 70px 16px 70px; justify-content: flex-start; }
+  .hero h1 { font-size: 34px; }
+  main { padding: 0 16px; margin-top: 24px; }
+  .card { padding: 32px 20px; margin-bottom: 24px; }
+  .about, .stories, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .stories { gap: 0; }
+  .about img { max-width: 320px; }
+}
+.stories p.byline { font-size: 14px; color: var(--muted); margin-top: 8px; }
