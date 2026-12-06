@@ -88,3 +88,5 @@ footer a { color: #fff; }
   .about img { max-width: 320px; }
 }
 .stories p.byline { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.stories .thumb { display: block; margin-bottom: 14px; }
+.stories .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
