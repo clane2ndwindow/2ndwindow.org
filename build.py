@@ -89,7 +89,8 @@ items = stories_html("twobig")
 
 home_hero = """<div class="hero-text"><div>
     <h1>Charles Lane</h1>
-    <p>Charles Lane covers the NYPD and crime in New York City for Gothamist and WNYC. He&rsquo;s won a national Murrow award and reported the podcast Everytown.</p>
+    <p>Relentless skeptic using visceral stories to show the world how it truly is. Very friendly, don&rsquo;t hesitate to contact.</p>
+    <a class="button" href="contact/">Contact</a>
   </div></div>"""
 home_body = f"""<section class="card about" aria-label="About">
   <img src="img/headshot.jpg" alt="Charles Lane" width="768" height="768">
@@ -106,7 +107,7 @@ home_body = f"""<section class="card about" aria-label="About">
   {items}
   <p class="more"><a href="https://gothamist.com/staff/charles-lane">All my Gothamist stories</a> &nbsp;&middot;&nbsp; <a href="https://www.npr.org/search?query=charles+lane">My NPR stories</a></p>
 </section>"""
-page("index.html", "Charles Lane", "Charles Lane covers the NYPD and crime in New York City for Gothamist and WNYC.", "Home", home_body, sub=False, hero=home_hero)
+page("index.html", "Charles Lane", "Charles Lane covers the NYPD and crime in New York City for Gothamist and WNYC. He's won a national Murrow award and reported the podcast Everytown.", "Home", home_body, sub=False, hero=home_hero)
 
 awards = """<section class="card">
   <h2>Awards and fellowships</h2>
