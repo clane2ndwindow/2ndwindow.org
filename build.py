@@ -15,12 +15,13 @@ def page(path, title, desc, current, body, sub=True, hero=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{"Charles Lane" if not sub else title + " | Charles Lane"}</title>
 <meta name="description" content="{desc}">
+<link rel="icon" href="{pre}img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{pre}img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="{pre}img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{pre}style.css">
+<link rel="stylesheet" href="{pre}style.css?v=3">
 </head>
 <body{' class="sub"' if sub else ''}>
 <header class="hero">
@@ -90,7 +91,7 @@ items = stories_html("twobig")
 home_hero = """<div class="hero-text"><div>
     <h1>Charles Lane</h1>
     <p>Relentless skeptic using visceral stories to show the world how it truly is. Very friendly, don&rsquo;t hesitate to contact.</p>
-    <a class="button" href="contact/">Contact</a>
+    <a class="button" href="contact/" role="button">Contact</a>
   </div></div>"""
 home_body = f"""<section class="card about" aria-label="About">
   <img src="img/headshot.jpg" alt="Charles Lane" width="768" height="768">
